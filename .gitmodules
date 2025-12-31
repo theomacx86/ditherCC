@@ -1,0 +1,3 @@
+[submodule "photoshop-cpp-sdk"]
+	path = photoshop-cpp-sdk
+	url = https://github.com/AdobeDocs/photoshop-cpp-sdk.git
